@@ -25,6 +25,9 @@ cd FileCreator
 ```
 pip install -r requirements.txt
 ```
+- Создайте и примените миграции:
+1) ```python manage.py makemigrations```
+2) ```python manage.py migrate```
 
 - Запустите локальный сервер Django командой:
 ```
